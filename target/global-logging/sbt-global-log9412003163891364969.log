@@ -1,0 +1,89 @@
+[debug] > Exec(early(addDefaultCommands), None, None)
+[debug] > Exec(addDefaultCommands, None, None)
+[debug] > Exec(early(initialize), None, None)
+[debug] > Exec(initialize, None, None)
+[debug] > Exec(boot, None, None)
+[debug] > Exec(writeSbtVersion, None, None)
+[info] Updated file /Users/pd/Documents/GitHub/SOLIDs/project/build.properties: set sbt.version to 1.10.1
+[debug] > Exec(reload, None, None)
+[debug] > Exec(sbtStashOnFailure, None, None)
+[debug] > Exec(onFailure loadFailed, None, None)
+[debug] > Exec(loadp, None, None)
+[info] welcome to sbt 1.10.1 (Oracle Corporation Java 23)
+[debug] Load.defaultLoad until apply took 23.445083ms
+[debug]           Load.loadUnit: plugins took 20.080625ms
+[debug]           Load.loadUnit: defsScala took 0.059375ms
+[debug] [Loading] Scanning directory /Users/pd/Documents/GitHub/SOLIDs/project
+[debug] [Loading] Found non-root projects 
+[debug] [Loading] Done in /Users/pd/Documents/GitHub/SOLIDs/project, returning: ()
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 7.1075 ms
+[debug]               Load.resolveProject(solids-build) took 13.928042ms
+[debug]             Load.loadTransitive: finalizeProject(Project(id solids-build, base: /Users/pd/Documents/GitHub/SOLIDs/project, plugins: List(<none>))) took 29.19925ms
+[debug] [Loading] Done in /Users/pd/Documents/GitHub/SOLIDs/project, returning: (solids-build)
+[debug]           Load.loadUnit: loadedProjectsRaw took 39.390916ms
+[debug]           Load.loadUnit: cleanEvalClasses took 0.173792ms
+[debug]         Load.loadUnit(file:/Users/pd/Documents/GitHub/SOLIDs/project/, ...) took 64.39625ms
+[debug]       Load.apply: load took 252.575667ms
+[debug]       Load.apply: resolveProjects took 1.754458ms
+[debug]       Load.apply: finalTransforms took 18.489459ms
+[debug]       Load.apply: config.delegates took 1.598208ms
+[debug]       Load.apply: Def.make(settings)... took 117.437792ms
+[debug]       Load.apply: structureIndex took 30.264667ms
+[debug]       Load.apply: mkStreams took 0.479917ms
+[info] loading project definition from /Users/pd/Documents/GitHub/SOLIDs/project
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug]     Load.loadUnit: plugins took 849.686458ms
+[debug]     Load.loadUnit: defsScala took 9.58E-4ms
+[debug] [Loading] Scanning directory /Users/pd/Documents/GitHub/SOLIDs
+[debug]       Load.loadUnit: mkEval took 1.942584ms
+[debug] [Loading] Found root project root w/ remaining 
+[debug] deducing auto plugins based on known facts Set(Atom(sbt.plugins.CorePlugin)) and clauses Clauses(Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.ScriptedPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.SbtPlugin),Set(Atom(sbt.ScriptedPlugin)))
+[debug] Clause(Atom(sbt.plugins.SemanticdbPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JUnitXmlReportPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.MiniDependencyTreePlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.IvyPlugin)))
+[debug] Clause(Atom(sbt.plugins.IvyPlugin),Set(Atom(sbt.plugins.JvmPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.SemanticdbPlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.JUnitXmlReportPlugin)))
+[debug] Clause(Atom(sbt.plugins.CorePlugin),Set(Atom(sbt.plugins.Giter8TemplatePlugin)))
+[debug] Clause(Atom(sbt.plugins.JvmPlugin),Set(Atom(sbt.plugins.MiniDependencyTreePlugin))))
+[debug]   :: deduced result: Matched(sbt.plugins.CorePlugin,sbt.plugins.Giter8TemplatePlugin,sbt.plugins.IvyPlugin,sbt.plugins.JvmPlugin,sbt.plugins.MiniDependencyTreePlugin,sbt.plugins.JUnitXmlReportPlugin,sbt.plugins.SemanticdbPlugin)
+[debug] Plugins.deducer#function took 0.586458 ms
+[info] loading settings for project root from build.sbt ...
+[debug]         Load.resolveProject(root) took 0.787ms
+[debug]       Load.loadTransitive: finalizeProject(Project(id root, base: /Users/pd/Documents/GitHub/SOLIDs, plugins: List(<none>))) took 1.66ms
+[debug] [Loading] Done in /Users/pd/Documents/GitHub/SOLIDs, returning: (root)
+[debug]     Load.loadUnit: loadedProjectsRaw took 1070.157834ms
+[debug]     Load.loadUnit: cleanEvalClasses took 1.281708ms
+[debug]   Load.loadUnit(file:/Users/pd/Documents/GitHub/SOLIDs/, ...) took 1921.572125ms
+[debug] Load.apply: load took 1925.782542ms
+[debug] Load.apply: resolveProjects took 0.054208ms
+[debug] Load.apply: finalTransforms took 4.767166ms
+[debug] Load.apply: config.delegates took 0.151875ms
+[debug] Load.apply: Def.make(settings)... took 37.80425ms
+[debug] Load.apply: structureIndex took 10.644833ms
+[debug] Load.apply: mkStreams took 0.001458ms
+[info] set current project to Solids (in build file:/Users/pd/Documents/GitHub/SOLIDs/)
+[debug] > Exec(sbtPopOnFailure, None, None)
+[debug] > Exec(resumeFromFailure, None, None)
+[debug] > Exec(notifyUsersAboutShell, None, None)
+[debug] > Exec(iflast shell, None, None)
+[debug] > Exec(shell, None, None)
+[info] sbt server started at local:///Users/pd/.sbt/1.0/server/1879f079210cec7cc453/sock
+[debug] Writing bsp connection file
+[info] started sbt server

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/SOLIDs.iml" filepath="$PROJECT_DIR$/SOLIDs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Solids.iml" filepath="$PROJECT_DIR$/.idea/modules/Solids.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Solids.Solids-build.iml" filepath="$PROJECT_DIR$/.idea/modules/Solids.Solids-build.iml" />
+    </modules>
+  </component>
+</project>
